@@ -1,0 +1,5 @@
+name: dbt_greenplum
+version: 1.12.0
+config-version: 2
+
+macro-paths: ["macros"]
